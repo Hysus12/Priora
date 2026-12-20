@@ -1,0 +1,12 @@
+.env*
+env.txt
+.dev.vars*
+.wrangler/
+node_modules/
+dist/
+*.rar
+*.zip
+*.psd
+*.xlsx
+*.log
+.DS_Store

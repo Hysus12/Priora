@@ -1,0 +1,11 @@
+{
+  "name": "priora-site",
+  "main": "./worker.mjs",
+  "compatibility_date": "2026-03-29",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "force-trailing-slash",
+    "run_worker_first": ["/api/contact", "/priora_v2", "/priora_v2/*"]
+  }
+}
